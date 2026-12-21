@@ -1,0 +1,201 @@
+/* GLOBAL */
+:root {
+  --black: #0f0e0e;
+  --white: #FFFDF5;
+  --gray: #4e42392c; 
+  --yellow: #FFD23F;
+  --pink: #FF6B6B; 
+  --blue: #012150;
+  --green: #88D498;
+  --orange: #FFA552;
+  --lavender: #e1daff;
+  --yellow-light: #ffefb9;
+  --pink-light: #ffbaba; 
+  --blue-light: #c3e1ff;
+  --green-light: #b2d3b9;
+  --orange-light: #ffe0c3;
+  --lavender-light: #e4ddff;
+}
+
+/* backgound color */
+.yellow {
+  background-color: var(--yellow);
+}
+.yellow-light {
+  background-color: var(--yellow-light);
+}
+.pink {
+  background-color: var(--pink);
+}
+.pink-light {
+  background-color: var(--pink-light);
+}
+.green {
+  background-color: var(--green);
+}
+.green-light {
+  background-color: var(--green-light);
+}
+.orange {
+  background-color: var(--orange);
+}
+.orange-light {
+  background-color: var(--orange-light);
+}
+.lavender {
+  background-color: var(--lavender);
+}
+.lavender-light {
+  background-color: var(--lavender-light);
+}
+
+
+/* Typography */
+/*BIG HEADERS */
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*BIG HEADERS, highlights */
+.space-grotesk {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* - regular text */
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* highlights, disclosures, notes */
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* ---------------------------- */
+/* ---------------------------- */
+/* ---------------------------- */
+strong {
+  font-weight: 700;
+}
+.link {  
+  color: var(--black);
+  display: inline-block;
+  line-height: 0.9em;
+  position: relative;
+  cursor: pointer;  
+}
+.link:hover {
+  background-color: var(--yellow);  
+}
+.link:active {
+  color: var(--blue);
+}
+.link-black {
+  color: var(--black);
+}
+.link-white {
+  color: var(--white);
+}
+.link-white:hover {
+  color: var(--black);
+}
+
+h1 {
+    font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 45px;
+}
+h2,
+h3,
+h4,
+h5,
+h6,
+a {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;  
+}
+h2 {
+    font-size: 1.7rem;
+}
+h3 {
+    font-size: 1.5rem;
+}
+h4 {
+    font-size: 1.3rem;
+}
+h5 {
+    font-size: 1.1rem;
+}
+h6 {
+    font-size: 0.9rem;
+}
+h1,
+h2 {
+  border-bottom: 3px solid var(--black);
+}
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+}
+
+
+p,
+abbr,
+cite,
+data,
+i,
+mark,
+small,
+li
+{
+font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.2rem;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 10px 0;
+}
+.bold {
+    font-weight: 700;
+}
+
+code,
+.highlight,
+.note
+{
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal; 
+}
+
+hr {
+    border-top: 3px solid black;
+}
+.label {
+  background-color: var(--pink);
+  padding: 5px;
+}
+
+
+
